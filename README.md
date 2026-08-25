@@ -116,7 +116,3 @@ The objective of this project is to understand how to control multiple DC motors
 The project also demonstrates motor direction control using digital signals and simulates basic robotic movement, including forward, backward, right, and left movement.
 
 ---
-
-## Author
-
-Summer Training Project
