@@ -91,7 +91,6 @@ You can view and run the complete circuit simulation on Tinkercad here:
 
 * `4_DC_Motors_L293D.ino` — Arduino source code for controlling the motors.
 * `4_DC_Motors_L293D_Circuit.jpg` — Screenshot of the complete Tinkercad circuit.
-* `4_DC_Motors_L293D_Simulation.mp4` — Video demonstrating the simulation and motor movement.
 * `README.md` — Project documentation.
 
 ---
