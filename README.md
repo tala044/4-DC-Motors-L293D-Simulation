@@ -81,11 +81,11 @@ The included simulation demonstrates that all four DC motors respond to the prog
 
 ---
 
-Tinkercad Simulation
+## Tinkercad Simulation
 
-You can view and run the complete circuit simulation on Tinkercad using the following link:
+You can view and run the complete circuit simulation on Tinkercad here:
 
-Tinkercad Project: [https://www.tinkercad.com/things/k4aA93yNcOb/editel?returnTo=%2Fdashboard ]
+🔗 [Open the Tinkercad Simulation](https://www.tinkercad.com/things/k4aA93yNcOb/editel?returnTo=%2Fdashboard)
 
 ## Files Included
 
